@@ -1,3 +1,43 @@
+// TASK N:
+
+/**
+ *  Shunday function yozing, 
+ * 
+ *    u string qabul qilsin va 
+ *    string palindrom yani togri oqilganda 
+ *      orqasidan oqilganda ham 
+ *      bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
+ * 
+ */
+
+/**
+ * MASALAN: 
+ *  palindromCheck("dad") return true;  
+ *  palindromCheck("son") return false;
+ */
+
+function palindromCheckManual(str: string): boolean {
+  let left = 0;
+  let right = str.length - 1;
+
+  while (left < right) {
+    const leftChar = str[left].toLowerCase();
+    const rightChar = str[right].toLowerCase();
+
+    if (leftChar !== rightChar) {
+      return false;
+    }
+
+    left++;
+    right--;
+  }
+
+  return true;
+}
+
+console.log(palindromCheckManual("dad")); // true
+console.log(palindromCheckManual("son")); // false
+
 // TASK M: 
 
 /**
@@ -13,20 +53,20 @@
  * 
  */
 
-interface SquareNumber {
-  number: number;
-  square: number;
-}
+// interface SquareNumber {
+//   number: number;
+//   square: number;
+// }
 
-function getSquareNumbers(numbers: number[]): SquareNumber[] {
-  return numbers.map((num) => ({
-    number: num,
-    square: num * num,
-  }));
-}
+// function getSquareNumbers(numbers: number[]): SquareNumber[] {
+//   return numbers.map((num) => ({
+//     number: num,
+//     square: num * num,
+//   }));
+// }
 
-console.log(getSquareNumbers([1, 2, 3]));
-console.log(getSquareNumbers([31, 23, 53]));
+// console.log(getSquareNumbers([1, 2, 3]));
+// console.log(getSquareNumbers([31, 23, 53]));
 
 
 
