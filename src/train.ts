@@ -1,3 +1,34 @@
+// TASK O:
+
+/**
+ * Shunday function yozing va 
+ * - u har xil qiymatlardan iborat array qabul qilsin.
+ * Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+ * 
+ * 
+ * MASALAN: 
+ *  calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45 
+ * 
+ * Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
+  Qolganlari nested bo'lib yoki type'lari number emas.
+*/
+
+  function calculateSumOfNumbers(values: unknown[]): number {
+  let sum = 0;
+
+  for (const value of values) {
+    if (typeof value === "number" && Number.isFinite(value)) {
+      sum += value;
+    }
+  }
+
+  return sum;
+}
+
+console.log(calculateSumOfNumbers([4, "10", { son: 12 }, true, 23]));
+console.log(calculateSumOfNumbers(["30", { son: 12 }]));
+console.log(calculateSumOfNumbers(["maktab", 54, "MIT", { son: 1 }, false, 21]));
+
 /**
  * Project Standards:
  * - Logging Standards
@@ -34,27 +65,27 @@
  *  palindromCheck("son") return false;
  */
 
-function palindromCheckManual(str: string): boolean {
-  let left = 0;
-  let right = str.length - 1;
+// function palindromCheckManual(str: string): boolean {
+//   let left = 0;
+//   let right = str.length - 1;
 
-  while (left < right) {
-    const leftChar = str[left].toLowerCase();
-    const rightChar = str[right].toLowerCase();
+//   while (left < right) {
+//     const leftChar = str[left].toLowerCase();
+//     const rightChar = str[right].toLowerCase();
 
-    if (leftChar !== rightChar) {
-      return false;
-    }
+//     if (leftChar !== rightChar) {
+//       return false;
+//     }
 
-    left++;
-    right--;
-  }
+//     left++;
+//     right--;
+//   }
 
-  return true;
-}
+//   return true;
+// }
 
-console.log(palindromCheckManual("dad")); // true
-console.log(palindromCheckManual("son")); // false
+// console.log(palindromCheckManual("dad")); // true
+// console.log(palindromCheckManual("son")); // false
 
 // TASK M: 
 
