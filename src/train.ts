@@ -9,6 +9,12 @@
  * - Error Handling
  */
 
+/**
+ * Traditional API
+ * REST API
+ * GraphQL API
+ */
+
 
 // TASK N:
 
