@@ -1,3 +1,15 @@
+/**
+ * Project Standards:
+ * - Logging Standards
+ * - Naming Standards
+ *    function, method, variable => Camel Case      goHome
+ *    class => PASCAL                               MemberService
+ *    folder => KEBAB                             
+ *    css => snake                                  button_style
+ * - Error Handling
+ */
+
+
 // TASK N:
 
 /**
