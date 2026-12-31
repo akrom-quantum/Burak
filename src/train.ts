@@ -1,3 +1,29 @@
+// TASK P:
+
+/**
+- Parametr sifatida yagona object qabul qiladigan function yozing.
+- Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+-
+- MASALAN: 
+-  objectToArray({ a: 10, b: 20 }) return [['a', 10], ['b', 20]];
+ */
+
+function objectToArray<T>(obj: Record<string, T>): [string, T][] {
+  const result: [string, T][] = [];
+
+  for (const key in obj) {
+    if (Object.prototype.hasOwnProperty.call(obj, key)) {
+      result.push([key, obj[key]]);
+    }
+  }
+
+  return result;
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+console.log(objectToArray({ name: "Marcus", age: 25 }));
+console.log(objectToArray({ x: 1, y: 2, z: 3 }));
+
 // TASK O:
 
 /**
@@ -13,21 +39,21 @@
   Qolganlari nested bo'lib yoki type'lari number emas.
 */
 
-  function calculateSumOfNumbers(values: unknown[]): number {
-  let sum = 0;
+//   function calculateSumOfNumbers(values: unknown[]): number {
+//   let sum = 0;
 
-  for (const value of values) {
-    if (typeof value === "number" && Number.isFinite(value)) {
-      sum += value;
-    }
-  }
+//   for (const value of values) {
+//     if (typeof value === "number" && Number.isFinite(value)) {
+//       sum += value;
+//     }
+//   }
 
-  return sum;
-}
+//   return sum;
+// }
 
-console.log(calculateSumOfNumbers([4, "10", { son: 12 }, true, 23]));
-console.log(calculateSumOfNumbers(["30", { son: 12 }]));
-console.log(calculateSumOfNumbers(["maktab", 54, "MIT", { son: 1 }, false, 21]));
+// console.log(calculateSumOfNumbers([4, "10", { son: 12 }, true, 23]));
+// console.log(calculateSumOfNumbers(["30", { son: 12 }]));
+// console.log(calculateSumOfNumbers(["maktab", 54, "MIT", { son: 1 }, false, 21]));
 
 /**
  * Project Standards:
