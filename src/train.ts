@@ -1,3 +1,10 @@
+
+/** 
+ * Traditional FD => SSR => EJS
+ * Modern FD      => SPA => React 
+ * 
+*/
+
 // TASK P:
 
 /**
@@ -8,21 +15,21 @@
 -  objectToArray({ a: 10, b: 20 }) return [['a', 10], ['b', 20]];
  */
 
-function objectToArray<T>(obj: Record<string, T>): [string, T][] {
-  const result: [string, T][] = [];
+// function objectToArray<T>(obj: Record<string, T>): [string, T][] {
+//   const result: [string, T][] = [];
 
-  for (const key in obj) {
-    if (Object.prototype.hasOwnProperty.call(obj, key)) {
-      result.push([key, obj[key]]);
-    }
-  }
+//   for (const key in obj) {
+//     if (Object.prototype.hasOwnProperty.call(obj, key)) {
+//       result.push([key, obj[key]]);
+//     }
+//   }
 
-  return result;
-}
+//   return result;
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
-console.log(objectToArray({ name: "Marcus", age: 25 }));
-console.log(objectToArray({ x: 1, y: 2, z: 3 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ name: "Marcus", age: 25 }));
+// console.log(objectToArray({ x: 1, y: 2, z: 3 }));
 
 // TASK O:
 
