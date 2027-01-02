@@ -1,3 +1,28 @@
+// TASK Q:
+
+/**
+- Shunday function yozing, u 2 ta parametrga ega bo'lib
+- birinchisi object, ikkinchisi string bo'lsin.
+- Agar qabul qilinayotgan ikkinchi string, objectning
+- biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+-
+- MASALAN: 
+-  hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+ */
+
+function hasProperty(obj: Record<string, unknown>, key: string): boolean {
+  for (const prop in obj) {
+    if (Object.prototype.hasOwnProperty.call(obj, prop) && prop === key) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); // true
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year")); // false
+console.log(hasProperty({ name: "BMW", model: "M3" }, "toString")); // false
 
 /** 
  * Traditional FD => SSR => EJS
