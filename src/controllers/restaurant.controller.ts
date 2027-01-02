@@ -11,11 +11,7 @@ const restaurantController: T = {};
 restaurantController.goHome = (req: Request, res: Response) => {
     try {
         console.log("goHome");
-        // LOGIC
-        // SERVICE MODEL
-        // ...
-        res.send("Home Page");
-        // send | json | redirect | end | render
+        res.render("home");
     } catch (err) {
         console.log("Error, goHome:", err);
     }
@@ -32,6 +28,7 @@ restaurantController.getLogin = (req: Request, res: Response) => {
 
 restaurantController.getSignup = (req: Request, res: Response) => {
     try {
+        console.log("getSignup");
         res.send("Signup Page");
     } catch (err) {
         console.log("Error, getSignup:", err);
